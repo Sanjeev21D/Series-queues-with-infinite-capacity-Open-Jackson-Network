@@ -12,25 +12,11 @@ Visual components and Python
 
 ## Theory
 
-### Open Jackson Networks
-
-An open Jackson network is a system of $k$ service stations where station $i$ ($i = 1, 2, 3, \dots, k$) has the following characteristics.
-
-- **(i)** An infinite queue capacity
-- **(ii)** Customer arrive at station $i$ from outside of the system according to a Poisson processes with parameter $r_i$.
-- **(iii)** $C_i$ servers at station $i$ with an exponential service time distribution with parameter $\mu_i$
-- **(iv)** Customers completing service at station $i$ next go to station $j$.
-- **(v)** Let $\lambda_j$ denote the total arrival rate of customers to the station $S_j$. Then the traffic flow equation is
-
-  ```math
-  \lambda_j = r_j + \sum_{i=1}^{m} \lambda_i p_{ij}
-  ```
+![Theory](images/theory.png)
 
 ## Procedure
 
-1. Average number of customers in the system $S_j$ is $L_{S_j} = \frac{\lambda_j}{\lambda_j - \mu_j}$
-2. Average number of customers in the overall system $L_S = \sum_{j=1}^k L_{S_j}$
-3. Average waiting time in the system $W_S = \frac{L_s}{r_1 + r_2 + \dots + r_k}$
+![Procedure](images/procedure.png)
 
 ## Program
 
@@ -76,7 +62,7 @@ print("------------------------------------------------------------------")
 
 ## Output
 
-![Output](output.png)
+![Output](images/output.png)
 
 ## Result
 
