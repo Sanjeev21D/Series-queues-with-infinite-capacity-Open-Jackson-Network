@@ -98,7 +98,7 @@ Average waiting time of an object in the conveyor S3 : 10.80 secs
 ------------------------------------------------------------------
 ```
 
-<!-- Paste output screenshot here if needed -->
+![Output](output.png)
 
 ## Result
 
