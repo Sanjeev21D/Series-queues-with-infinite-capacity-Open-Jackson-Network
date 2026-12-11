@@ -76,28 +76,6 @@ print("------------------------------------------------------------------")
 
 ## Output
 
-```text
-Enter the mean inter arrival time of objects from Feeder (in secs): 12
-Enter the mean  inter service time of Lathe Machine 1 (in secs) : 1
-Enter the mean  inter service time of Lathe Machine 2 (in secs) : 1.3
-Enter the mean  inter service time of Lathe Machine 3 (in secs) : 1.2
-Enter the Additional time taken for the Robot (in secs) : 6
-------------------------------------------------------------------
-Series Queues with infinite capacity- Open Jackson Network
-------------------------------------------------------------------
-Average number of objects in the system S1 : 1.40
-Average number of objects in the system S2 : 1.55
-Average number of objects in the system S3 : 1.50
-Average number of objects in the overall system    : 4.45
-Average number of objects in the conveyor S1  : 0.82
-Average number of objects in the conveyor S2  : 0.94
-Average number of objects in the conveyor S3  : 0.90
-Average waiting time of an object in the conveyor S1 : 9.80 secs
-Average waiting time of an object in the conveyor S2 : 11.34 secs
-Average waiting time of an object in the conveyor S3 : 10.80 secs
-------------------------------------------------------------------
-```
-
 ![Output](output.png)
 
 ## Result
