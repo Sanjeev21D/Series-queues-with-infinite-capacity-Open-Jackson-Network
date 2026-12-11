@@ -22,9 +22,9 @@ An open Jackson network is a system of $k$ service stations where station $i$ ($
 - **(iv)** Customers completing service at station $i$ next go to station $j$.
 - **(v)** Let $\lambda_j$ denote the total arrival rate of customers to the station $S_j$. Then the traffic flow equation is
 
-  $$
+  ```math
   \lambda_j = r_j + \sum_{i=1}^{m} \lambda_i p_{ij}
-  $$
+  ```
 
 ## Procedure
 
